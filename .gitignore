@@ -1,0 +1,24 @@
+# .gitignore
+
+# -----------------
+# 1. SECRETS
+# -----------------
+.env
+
+# -----------------
+# 2. VIRTUAL ENVIRONMENT
+# -----------------
+venv/
+*.venv/
+.vscode-test/
+
+# -----------------
+# 3. PYTHON CACHE AND TEMP FILES
+# -----------------
+__pycache__/
+*.pyc
+
+# -----------------
+# 4. DATABASE (TEMPORARY DURING DEVELOPMENT)
+# -----------------
+subscriptions.db
